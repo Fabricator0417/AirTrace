@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "method": "Spearman rank correlation",
+  "observation_unit": "county-year, calculated separately by year",
+  "records": [
+    {
+      "year": 2021,
+      "total_expenditure": {
+        "coefficient": 0.2507,
+        "p_value": 0.2603,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      },
+      "per_capita_expenditure": {
+        "coefficient": 0.2255,
+        "p_value": 0.313,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      }
+    },
+    {
+      "year": 2022,
+      "total_expenditure": {
+        "coefficient": 0.0998,
+        "p_value": 0.6586,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      },
+      "per_capita_expenditure": {
+        "coefficient": 0.1876,
+        "p_value": 0.4031,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      }
+    },
+    {
+      "year": 2023,
+      "total_expenditure": {
+        "coefficient": -0.0205,
+        "p_value": 0.9277,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      },
+      "per_capita_expenditure": {
+        "coefficient": 0.0947,
+        "p_value": 0.6752,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      }
+    },
+    {
+      "year": 2024,
+      "total_expenditure": {
+        "coefficient": -0.2894,
+        "p_value": 0.1915,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      },
+      "per_capita_expenditure": {
+        "coefficient": -0.2633,
+        "p_value": 0.2364,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      }
+    },
+    {
+      "year": 2025,
+      "total_expenditure": {
+        "coefficient": -0.0755,
+        "p_value": 0.7383,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      },
+      "per_capita_expenditure": {
+        "coefficient": -0.0335,
+        "p_value": 0.8823,
+        "sample_size": 22,
+        "excluded_count": 0,
+        "status": "calculated"
+      }
+    }
+  ],
+  "limitations": [
+    "相關不代表因果；較高污染也可能促使政府增加支出。",
+    "地方決算不包含所有中央、民間或跨區域投入。",
+    "人均支出只在同年度人口資料可取得時分析。"
+  ]
+}

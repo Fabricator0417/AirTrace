@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T11:47:51.375588+08:00",
+  "pollutant": "PM2.5",
+  "unit": "µg/m³",
+  "timezone": "Asia/Taipei",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "missing_years": [],
+  "input_file_count": 462,
+  "hourly_row_count": 4050816,
+  "valid_hourly_row_count": 3980206,
+  "duplicate_observation_count": 0,
+  "date_min": "2020-01-01T00:00:00+08:00",
+  "date_max": "2025-12-31T23:00:00+08:00",
+  "invalid_flags": [
+    "#",
+    "*",
+    "x",
+    "A"
+  ],
+  "unmatched_stations": [
+    "萬里"
+  ],
+  "coverage_threshold": 0.75,
+  "threshold_status": "project_rule_not_official_standard",
+  "monthly_rows": 5544,
+  "yearly_rows": 462,
+  "aggregation_method": "equal mean of eligible general-station annual means",
+  "downloads": [
+    {
+      "label": "縣市人口與面積",
+      "filename": "county_demographics.csv",
+      "description": "2020–2025 年人口、面積、高齡比例與人口密度。"
+    },
+    {
+      "label": "縣市空污治理經費",
+      "filename": "county_finance.csv",
+      "description": "2021–2025 地方歲出決算、衍生指標與同年度 PM2.5；缺值保留空白。"
+    },
+    {
+      "label": "測站月平均",
+      "filename": "air_quality_monthly.csv",
+      "description": "測站、年月、PM2.5 月平均、有效時數與涵蓋率"
+    },
+    {
+      "label": "測站年平均",
+      "filename": "air_quality_yearly.csv",
+      "description": "測站年度 PM2.5、站型、位置、有效時數與涵蓋率"
+    },
+    {
+      "label": "縣市年平均",
+      "filename": "county_air_quality.csv",
+      "description": "符合門檻之一般站年平均等權彙總"
+    }
+  ]
+}

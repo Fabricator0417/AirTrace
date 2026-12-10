@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source_title": "各級環保單位歲出決算（STAT_P_142）",
+  "source_url": "https://data.moenv.gov.tw/dataset/detail/STAT_P_142",
+  "coverage": "2021–2025",
+  "accounting_basis": "地方環保單位歲出決算（非預算）",
+  "source_unit": "新臺幣千元",
+  "display_unit": "新臺幣元",
+  "population_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "structure_tolerance_ntd": 1000,
+  "source_sha256": "221f7405f59eff16254e5fcaaf9f7ba7d3bfc57692e7c4c5d8f1897d45d03f77",
+  "limitations": [
+    "財政資料未包含 2020 年；不補值或改用其他年度作為替代。",
+    "人口與面積資料涵蓋 2020–2025；財政標準化指標僅呈現有決算資料的 2021–2025。",
+    "地方決算不代表全部中央、基金或民間投入；基金支出未與決算相加。",
+    "相關不代表因果，且污染、氣象、產業結構與政策時滯都可能影響結果。"
+  ]
+}

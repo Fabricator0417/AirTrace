@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "moenv_historical_air_quality",
+      "title": "環境部歷年監測資料",
+      "url": "https://airtw.moenv.gov.tw/CHT/Query/His_Data.aspx",
+      "local_path": "data/raw/air_quality/2025",
+      "coverage_observed": "2020–2025",
+      "downloaded_at": null,
+      "status": "local_files_present",
+      "notes": "原始檔下載日期未知；目前共 462 個測站年度檔，以 SHA-256 雜湊追蹤。"
+    },
+    {
+      "source_id": "moenv_station_metadata",
+      "title": "空氣品質監測站基本資料",
+      "url": "https://data.gov.tw/dataset/6075",
+      "local_path": "data/raw/stations/aqx_p_07.xml",
+      "downloaded_at": null,
+      "status": "local_file_present"
+    },
+    {
+      "source_id": "moi_demographics",
+      "title": "土地面積、人口密度、年齡結構及扶養比例",
+      "url": "https://data.gov.tw/dataset/6326",
+      "local_path": "data/raw/demographics/2020_2025人口概況.csv",
+      "coverage_observed": "2020–2025",
+      "downloaded_at": null,
+      "status": "local_files_present",
+      "notes": "人口概況與縣市面積兩份政府統計矩陣已正規化為 county_demographics.csv；2024 人口與既有資料一致，面積及高齡比例僅有顯示精度差異。"
+    },
+    {
+      "source_id": "moenv_air_quality_meteorology",
+      "title": "環境部空氣品質監測網：季節、氣象與區域地形",
+      "url": "https://airtw.moenv.gov.tw/CHT/Encyclopedia/pedia08/pedia8_2.aspx",
+      "local_path": null,
+      "coverage_observed": "機制說明",
+      "downloaded_at": "2026-12-08",
+      "status": "official_reference_verified",
+      "notes": "用於說明水平風、混合層、降雨及季節變化；區域地形補充頁為 pedia8_5.aspx。"
+    },
+    {
+      "source_id": "hsieh_2022_complex_topography",
+      "title": "中臺灣複雜地形、局地環流與邊界層傳輸研究",
+      "url": "https://doi.org/10.2151/jmsj.2022-028",
+      "local_path": null,
+      "coverage_observed": "中臺灣機制研究",
+      "downloaded_at": "2026-12-08",
+      "status": "peer_reviewed_reference_verified",
+      "notes": "背風渦旋與邊界層日變化影響污染傳輸及累積。"
+    },
+    {
+      "source_id": "cheng_2019_pm25_meteorology",
+      "title": "臺灣 PM2.5 長期變化與氣象條件研究",
+      "url": "https://doi.org/10.1038/s41598-019-43104-x",
+      "local_path": null,
+      "coverage_observed": "2006–2017 PM2.5；1979–2017 氣象再分析",
+      "downloaded_at": "2026-12-08",
+      "status": "peer_reviewed_reference_verified",
+      "notes": "說明西南部背風與停滯風場可能抵銷部分濃度改善。"
+    },
+    {
+      "source_id": "chou_walther_2022_air_quality_injustice",
+      "title": "Air quality injustice in Taiwan",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/afe039bb-669d-4163-b613-92669f341f94",
+      "local_path": null,
+      "coverage_observed": "臺灣環境治理與公平性研究",
+      "downloaded_at": "2026-12-08",
+      "status": "scholarly_reference_verified",
+      "notes": "用於提出差異化政策與社經脆弱性問題；本站不據此直接判定個別縣市。"
+    },
+    {
+      "source_id": "moenv_environmental_final_accounts",
+      "title": "各級環保單位歲出決算（STAT_P_142）",
+      "url": "https://data.moenv.gov.tw/dataset/detail/STAT_P_142",
+      "local_path": "data/raw/finance/各級環保單位歲出決算.csv",
+      "coverage_observed": "2021–2025",
+      "downloaded_at": "2026-12-07",
+      "status": "local_file_hash_verified",
+      "notes": "地方環保單位歲出決算，原始金額單位為新臺幣千元；網站轉為新臺幣元。決算不等於預算，且未與空污基金支出相加。"
+    },
+    {
+      "source_id": "nlsc_county_boundaries",
+      "title": "直轄市、縣市界線（TWD97 經緯度）",
+      "url": "https://data.gov.tw/dataset/7442",
+      "local_path": "data/raw/boundaries/county_boundaries_1140318.zip",
+      "coverage_observed": "1140318",
+      "downloaded_at": "2026-12-02",
+      "status": "official_file_downloaded",
+      "notes": "官方 SHP 經 pyshp 轉為 WGS84 相容 GeoJSON，並以 0.0015 度容差簡化供網頁顯示。"
+    },
+    {
+      "source_id": "moenv_aqi_definition",
+      "title": "環境部空氣品質指標",
+      "url": "https://airtw.moenv.gov.tw/cht/Information/Standard/AirQualityIndicatorNew.aspx",
+      "local_path": null,
+      "downloaded_at": "2026-12-02",
+      "status": "official_definition_verified",
+      "notes": "2025-01-01 起施行的 AQI 分級、污染物副指標與健康活動建議已核對官方頁面。"
+    },
+    {
+      "source_id": "nlsc_county_codes",
+      "title": "代碼服務－縣市清單（戶政）",
+      "url": "https://api.nlsc.gov.tw/other/ListCounty",
+      "local_path": "data/raw/boundaries/county_codes.xml",
+      "downloaded_at": "2026-12-01",
+      "status": "local_file_present"
+    }
+  ]
+}

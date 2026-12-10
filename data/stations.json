@@ -1,0 +1,775 @@
+{
+  "schema_version": 1,
+  "stations": [
+    {
+      "site_id": "27",
+      "site_name": "三義",
+      "county_name": "苗栗縣",
+      "township": "三義鄉",
+      "site_type": "一般站",
+      "latitude": 24.38248443,
+      "longitude": 120.75956754,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "67",
+      "site_name": "三重",
+      "county_name": "新北市",
+      "township": "三重區",
+      "site_type": "交通站",
+      "latitude": 25.072611,
+      "longitude": 121.493806,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "68",
+      "site_name": "中壢",
+      "county_name": "桃園市",
+      "township": "中壢區",
+      "site_type": "交通站",
+      "latitude": 24.953278,
+      "longitude": 121.221667,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "12",
+      "site_name": "中山",
+      "county_name": "臺北市",
+      "township": "中山區",
+      "site_type": "一般站",
+      "latitude": 25.062361,
+      "longitude": 121.526528,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "35",
+      "site_name": "二林",
+      "county_name": "彰化縣",
+      "township": "二林鎮",
+      "site_type": "一般站",
+      "latitude": 23.925175,
+      "longitude": 120.409653,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "49",
+      "site_name": "仁武",
+      "county_name": "高雄市",
+      "township": "仁武區",
+      "site_type": "一般站",
+      "latitude": 22.689056,
+      "longitude": 120.332631,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "66",
+      "site_name": "冬山",
+      "county_name": "宜蘭縣",
+      "township": "冬山鄉",
+      "site_type": "一般站",
+      "latitude": 24.632203,
+      "longitude": 121.792928,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "56",
+      "site_name": "前金",
+      "county_name": "高雄市",
+      "township": "前金區",
+      "site_type": "一般站",
+      "latitude": 22.63390278,
+      "longitude": 120.28676111,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "57",
+      "site_name": "前鎮",
+      "county_name": "高雄市",
+      "township": "前鎮區",
+      "site_type": "工業站",
+      "latitude": 22.6044507,
+      "longitude": 120.30833356,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "36",
+      "site_name": "南投",
+      "county_name": "南投縣",
+      "township": "南投市",
+      "site_type": "一般站",
+      "latitude": 23.913,
+      "longitude": 120.685306,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "14",
+      "site_name": "古亭",
+      "county_name": "臺北市",
+      "township": "大安區",
+      "site_type": "一般站",
+      "latitude": 25.020608,
+      "longitude": 121.529556,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "44",
+      "site_name": "善化",
+      "county_name": "臺南市",
+      "township": "善化區",
+      "site_type": "一般站",
+      "latitude": 23.11337642,
+      "longitude": 120.29740529,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "42",
+      "site_name": "嘉義",
+      "county_name": "嘉義市",
+      "township": "西區",
+      "site_type": "一般站",
+      "latitude": 23.46477865,
+      "longitude": 120.44125148,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "5",
+      "site_name": "土城",
+      "county_name": "新北市",
+      "township": "土城區",
+      "site_type": "一般站",
+      "latitude": 24.982528,
+      "longitude": 121.451861,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "72",
+      "site_name": "埔里",
+      "county_name": "南投縣",
+      "township": "埔里鎮",
+      "site_type": "其它站",
+      "latitude": 23.968842,
+      "longitude": 120.967903,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "1",
+      "site_name": "基隆",
+      "county_name": "基隆市",
+      "township": "信義區",
+      "site_type": "一般站",
+      "latitude": 25.129167,
+      "longitude": 121.760056,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "11",
+      "site_name": "士林",
+      "county_name": "臺北市",
+      "township": "北投區",
+      "site_type": "一般站",
+      "latitude": 25.10334003,
+      "longitude": 121.51666356,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "16",
+      "site_name": "大同",
+      "county_name": "臺北市",
+      "township": "大同區",
+      "site_type": "交通站",
+      "latitude": 25.06331455,
+      "longitude": 121.51342074,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "18",
+      "site_name": "大園",
+      "county_name": "桃園市",
+      "township": "大園區",
+      "site_type": "一般站",
+      "latitude": 25.06100357,
+      "longitude": 121.20251473,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "51",
+      "site_name": "大寮",
+      "county_name": "高雄市",
+      "township": "大寮區",
+      "site_type": "一般站",
+      "latitude": 22.56413611,
+      "longitude": 120.425311,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "30",
+      "site_name": "大里",
+      "county_name": "臺中市",
+      "township": "大里區",
+      "site_type": "一般站",
+      "latitude": 24.09961111,
+      "longitude": 120.67844444,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "45",
+      "site_name": "安南",
+      "county_name": "臺南市",
+      "township": "安南區",
+      "site_type": "一般站",
+      "latitude": 23.048197,
+      "longitude": 120.2175,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "65",
+      "site_name": "宜蘭",
+      "county_name": "宜蘭縣",
+      "township": "宜蘭市",
+      "site_type": "一般站",
+      "latitude": 24.747917,
+      "longitude": 121.746394,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "84",
+      "site_name": "富貴角",
+      "county_name": "新北市",
+      "township": "石門區",
+      "site_type": "背景站",
+      "latitude": 25.29681695,
+      "longitude": 121.53656894,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "58",
+      "site_name": "小港",
+      "county_name": "高雄市",
+      "township": "小港區",
+      "site_type": "一般站",
+      "latitude": 22.565833,
+      "longitude": 120.337736,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "59",
+      "site_name": "屏東",
+      "county_name": "屏東縣",
+      "township": "屏東市",
+      "site_type": "一般站",
+      "latitude": 22.673081,
+      "longitude": 120.488033,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "38",
+      "site_name": "崙背",
+      "county_name": "雲林縣",
+      "township": "崙背鄉",
+      "site_type": "一般站",
+      "latitude": 23.757547,
+      "longitude": 120.348742,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "54",
+      "site_name": "左營",
+      "county_name": "高雄市",
+      "township": "左營區",
+      "site_type": "一般站",
+      "latitude": 22.674861,
+      "longitude": 120.292917,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "20",
+      "site_name": "平鎮",
+      "county_name": "桃園市",
+      "township": "平鎮區",
+      "site_type": "一般站",
+      "latitude": 24.952786,
+      "longitude": 121.203986,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "33",
+      "site_name": "彰化",
+      "county_name": "彰化縣",
+      "township": "彰化市",
+      "site_type": "一般站",
+      "latitude": 24.066,
+      "longitude": 120.541519,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "71",
+      "site_name": "復興",
+      "county_name": "高雄市",
+      "township": "前鎮區",
+      "site_type": "交通站",
+      "latitude": 22.608711,
+      "longitude": 120.312017,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "31",
+      "site_name": "忠明",
+      "county_name": "臺中市",
+      "township": "南屯區",
+      "site_type": "一般站",
+      "latitude": 24.151958,
+      "longitude": 120.641092,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "61",
+      "site_name": "恆春",
+      "county_name": "屏東縣",
+      "township": "恆春鎮",
+      "site_type": "一般站",
+      "latitude": 21.958069,
+      "longitude": 120.788928,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "37",
+      "site_name": "斗六",
+      "county_name": "雲林縣",
+      "township": "斗六市",
+      "site_type": "一般站",
+      "latitude": 23.711853,
+      "longitude": 120.544994,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "4",
+      "site_name": "新店",
+      "county_name": "新北市",
+      "township": "新店區",
+      "site_type": "一般站",
+      "latitude": 24.977222,
+      "longitude": 121.537778,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "39",
+      "site_name": "新港",
+      "county_name": "嘉義縣",
+      "township": "新港鄉",
+      "site_type": "一般站",
+      "latitude": 23.554839,
+      "longitude": 120.345531,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "43",
+      "site_name": "新營",
+      "county_name": "臺南市",
+      "township": "新營區",
+      "site_type": "一般站",
+      "latitude": 23.305633,
+      "longitude": 120.31725,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "24",
+      "site_name": "新竹",
+      "county_name": "新竹市",
+      "township": "東區",
+      "site_type": "一般站",
+      "latitude": 24.8056356,
+      "longitude": 120.97236752,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "7",
+      "site_name": "新莊",
+      "county_name": "新北市",
+      "township": "新莊區",
+      "site_type": "一般站",
+      "latitude": 25.037972,
+      "longitude": 121.4325,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "40",
+      "site_name": "朴子",
+      "county_name": "嘉義縣",
+      "township": "朴子市",
+      "site_type": "一般站",
+      "latitude": 23.46538,
+      "longitude": 120.2478,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "15",
+      "site_name": "松山",
+      "county_name": "臺北市",
+      "township": "松山區",
+      "site_type": "一般站",
+      "latitude": 25.05,
+      "longitude": 121.578611,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "6",
+      "site_name": "板橋",
+      "county_name": "新北市",
+      "township": "板橋區",
+      "site_type": "一般站",
+      "latitude": 25.012972,
+      "longitude": 121.458667,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "9",
+      "site_name": "林口",
+      "county_name": "新北市",
+      "township": "林口區",
+      "site_type": "一般站",
+      "latitude": 25.07798949,
+      "longitude": 121.36548982,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "52",
+      "site_name": "林園",
+      "county_name": "高雄市",
+      "township": "林園區",
+      "site_type": "一般站",
+      "latitude": 22.4795,
+      "longitude": 120.41175,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "17",
+      "site_name": "桃園",
+      "county_name": "桃園市",
+      "township": "桃園區",
+      "site_type": "一般站",
+      "latitude": 24.9947107,
+      "longitude": 121.30500531,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "53",
+      "site_name": "楠梓",
+      "county_name": "高雄市",
+      "township": "楠梓區",
+      "site_type": "一般站",
+      "latitude": 22.733667,
+      "longitude": 120.328289,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "48",
+      "site_name": "橋頭",
+      "county_name": "高雄市",
+      "township": "橋頭區",
+      "site_type": "背景站",
+      "latitude": 22.757506,
+      "longitude": 120.305689,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "70",
+      "site_name": "永和",
+      "county_name": "新北市",
+      "township": "永和區",
+      "site_type": "交通站",
+      "latitude": 25.017,
+      "longitude": 121.516306,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "2",
+      "site_name": "汐止",
+      "county_name": "新北市",
+      "township": "汐止區",
+      "site_type": "一般站",
+      "latitude": 25.06624,
+      "longitude": 121.64081,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "29",
+      "site_name": "沙鹿",
+      "county_name": "臺中市",
+      "township": "沙鹿區",
+      "site_type": "一般站",
+      "latitude": 24.225628,
+      "longitude": 120.568794,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "10",
+      "site_name": "淡水",
+      "county_name": "新北市",
+      "township": "淡水區",
+      "site_type": "一般站",
+      "latitude": 25.1645,
+      "longitude": 121.449239,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "22",
+      "site_name": "湖口",
+      "county_name": "新竹縣",
+      "township": "湖口鄉",
+      "site_type": "一般站",
+      "latitude": 24.90009696,
+      "longitude": 121.03886894,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "60",
+      "site_name": "潮州",
+      "county_name": "屏東縣",
+      "township": "潮州鎮",
+      "site_type": "一般站",
+      "latitude": 22.523108,
+      "longitude": 120.561175,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "69",
+      "site_name": "竹山",
+      "county_name": "南投縣",
+      "township": "竹山鎮",
+      "site_type": "一般站",
+      "latitude": 23.756389,
+      "longitude": 120.677306,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "23",
+      "site_name": "竹東",
+      "county_name": "新竹縣",
+      "township": "竹東鎮",
+      "site_type": "一般站",
+      "latitude": 24.74091408,
+      "longitude": 121.08895493,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "34",
+      "site_name": "線西",
+      "county_name": "彰化縣",
+      "township": "線西鄉",
+      "site_type": "工業站",
+      "latitude": 24.131672,
+      "longitude": 120.469061,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "47",
+      "site_name": "美濃",
+      "county_name": "高雄市",
+      "township": "美濃區",
+      "site_type": "一般站",
+      "latitude": 22.883583,
+      "longitude": 120.530542,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "46",
+      "site_name": "臺南",
+      "county_name": "臺南市",
+      "township": "東區",
+      "site_type": "一般站",
+      "latitude": 22.98928311,
+      "longitude": 120.21947897,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "62",
+      "site_name": "臺東",
+      "county_name": "臺東縣",
+      "township": "台東市",
+      "site_type": "一般站",
+      "latitude": 22.755358,
+      "longitude": 121.15045,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "41",
+      "site_name": "臺西",
+      "county_name": "雲林縣",
+      "township": "臺西鄉",
+      "site_type": "工業站",
+      "latitude": 23.702175,
+      "longitude": 120.19933333,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "63",
+      "site_name": "花蓮",
+      "county_name": "花蓮縣",
+      "township": "花蓮市",
+      "site_type": "一般站",
+      "latitude": 23.971306,
+      "longitude": 121.599769,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "26",
+      "site_name": "苗栗",
+      "county_name": "苗栗縣",
+      "township": "苗栗市",
+      "site_type": "一般站",
+      "latitude": 24.56499183,
+      "longitude": 120.82011468,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "8",
+      "site_name": "菜寮",
+      "county_name": "新北市",
+      "township": "三重區",
+      "site_type": "一般站",
+      "latitude": 25.06895,
+      "longitude": 121.481028,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "13",
+      "site_name": "萬華",
+      "county_name": "臺北市",
+      "township": "萬華區",
+      "site_type": "一般站",
+      "latitude": 25.046503,
+      "longitude": 121.507972,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": null,
+      "site_name": "萬里",
+      "county_name": null,
+      "township": null,
+      "site_type": null,
+      "latitude": null,
+      "longitude": null,
+      "metadata_status": "unmatched"
+    },
+    {
+      "site_id": "32",
+      "site_name": "西屯",
+      "county_name": "臺中市",
+      "township": "西屯區",
+      "site_type": "一般站",
+      "latitude": 24.162197,
+      "longitude": 120.616917,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "19",
+      "site_name": "觀音",
+      "county_name": "桃園市",
+      "township": "觀音區",
+      "site_type": "背景站",
+      "latitude": 25.03556747,
+      "longitude": 121.08283092,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "28",
+      "site_name": "豐原",
+      "county_name": "臺中市",
+      "township": "豐原區",
+      "site_type": "一般站",
+      "latitude": 24.25699731,
+      "longitude": 120.74252414,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "77",
+      "site_name": "金門",
+      "county_name": "金門縣",
+      "township": "金城鎮",
+      "site_type": "一般站",
+      "latitude": 24.432133,
+      "longitude": 118.312256,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "80",
+      "site_name": "關山",
+      "county_name": "臺東縣",
+      "township": "關山鎮",
+      "site_type": "其它站",
+      "latitude": 23.045083,
+      "longitude": 121.161933,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "64",
+      "site_name": "陽明",
+      "county_name": "臺北市",
+      "township": "北投區",
+      "site_type": "公園站",
+      "latitude": 25.182722,
+      "longitude": 121.529583,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "25",
+      "site_name": "頭份",
+      "county_name": "苗栗縣",
+      "township": "頭份市",
+      "site_type": "工業站",
+      "latitude": 24.69690679,
+      "longitude": 120.89869286,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "78",
+      "site_name": "馬公",
+      "county_name": "澎湖縣",
+      "township": "馬公市",
+      "site_type": "一般站",
+      "latitude": 23.569031,
+      "longitude": 119.566158,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "75",
+      "site_name": "馬祖",
+      "county_name": "連江縣",
+      "township": "南竿鄉",
+      "site_type": "一般站",
+      "latitude": 26.153736,
+      "longitude": 119.952724,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "50",
+      "site_name": "鳳山",
+      "county_name": "高雄市",
+      "township": "鳳山區",
+      "site_type": "交通站",
+      "latitude": 22.628126,
+      "longitude": 120.357422,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "83",
+      "site_name": "麥寮",
+      "county_name": "雲林縣",
+      "township": "麥寮鄉",
+      "site_type": "工業站",
+      "latitude": 23.753506,
+      "longitude": 120.251825,
+      "metadata_status": "matched"
+    },
+    {
+      "site_id": "21",
+      "site_name": "龍潭",
+      "county_name": "桃園市",
+      "township": "龍潭區",
+      "site_type": "一般站",
+      "latitude": 24.86400048,
+      "longitude": 121.21645772,
+      "metadata_status": "matched"
+    }
+  ]
+}

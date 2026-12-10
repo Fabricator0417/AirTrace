@@ -1,0 +1,7153 @@
+{
+  "schema_version": 1,
+  "season_definition": {
+    "winter": [
+      12,
+      1,
+      2
+    ],
+    "spring": [
+      3,
+      4,
+      5
+    ],
+    "summer": [
+      6,
+      7,
+      8
+    ],
+    "autumn": [
+      9,
+      10,
+      11
+    ]
+  },
+  "seasonal": [
+    {
+      "county_name": "南投縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 20.8461681847,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 21.5414034055,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 7.6910502548,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 23.6930983769,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 19.0789979445,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 24.4890856933,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.7754295844,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 27.6940257547,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 16.5421387515,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 20.3470052072,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 6.8720625366,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 18.2178519808,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 19.2901455869,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 23.0461969043,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 7.048272732,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 21.3254078825,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 14.9662288701,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 21.291819716,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 8.7393292515,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 22.5555072048,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 15.0159979939,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 17.0243815708,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 7.7774482161,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "南投縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 20.5659897248,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 23.1790812038,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 21.0722200893,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 5.7144449087,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 27.637168256,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 19.214320327,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 26.844361059,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 6.7278700443,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 34.1655665163,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 17.8572113362,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 23.7212933547,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 5.4644361144,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 22.5622270084,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 20.2042529478,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 23.8051925527,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 5.8875803237,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 25.852339419,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 15.5318174374,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 21.4795614122,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 6.7716264296,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 25.0757912791,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 14.0630683219,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 17.6497373558,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 6.1977670073,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 24.2183703729,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 19.4239149668,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 19.582532565,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 6.9424003207,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 23.5546279775,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 17.0976309098,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 22.5630150156,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.6911114563,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 29.2206258125,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 18.0309764251,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 22.7138245727,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 7.4369143222,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 19.0722516377,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 17.6588834428,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 24.003535002,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 9.1231985793,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 24.3472506942,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 12.7083975157,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 22.0803554718,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 8.5640969739,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 23.580460834,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 14.6803590916,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 18.2239954947,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 8.7126557075,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "嘉義縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 19.9968603506,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 10.6290201406,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 14.0411430464,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 9.1948594609,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 12.7295577579,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 9.888343945,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 14.6987235489,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 9.3366218008,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 13.630051866,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 9.2238802376,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 12.1653519135,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 8.2311024001,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 10.0874924018,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 9.3627569733,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 15.3111966428,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 9.0498515274,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 13.0331265558,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 5.0898245903,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 13.1886962347,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 7.5731959921,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 13.9935070317,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 7.8034794393,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 12.5650483616,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 5.3774307113,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "基隆市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 12.1473317864,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 8.2473226486,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 11.4429386611,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 8.1573636702,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 9.4603740699,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 7.4065274493,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 11.4381050972,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 7.2262388749,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 11.002131981,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 5.7828541356,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 8.5151478121,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 6.2716845931,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 6.7882621515,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 7.7321563709,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 11.2052952621,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 7.3184813303,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 8.0834407319,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 5.5678960781,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 12.357312341,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 7.1503122037,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 9.8022198961,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 7.7798677748,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 11.2643196081,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 7.0197237836,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "宜蘭縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 9.455389231,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 17.9519432807,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 16.1273581832,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 6.3741884701,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 21.245040005,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 14.4099178343,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 16.548383723,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 6.4640086386,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 24.6704327418,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 15.2312403663,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 14.4075673738,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 5.7237478004,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 20.6075593058,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 13.6537145264,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 15.8938056261,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 6.5836374847,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 20.2370836317,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 12.4875279758,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 15.9578596483,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 6.8356563311,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 20.5130576334,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 12.7749872519,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 12.8792416541,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 6.8621479195,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "屏東縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 19.9737725026,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 17.7779948584,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 18.2971998407,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 7.9313755631,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 21.1143272578,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 17.041063272,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 21.9694102384,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.6890993431,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 25.5702429245,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 16.3112654617,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 20.3538038521,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 8.2584709411,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 15.017031933,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 17.6307613295,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 23.3769801073,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 9.8387118743,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 20.0983694587,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 12.3990369092,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 20.6554333821,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 8.8648454445,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 20.3209123812,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 14.1373586107,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 17.1617381015,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 9.0674872506,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "彰化縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 17.0868561252,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 11.4975847524,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 15.2237514615,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 9.3451948499,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 13.7925650055,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 9.1244471361,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 16.5081173032,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.9015117664,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 15.128681333,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 8.4115145516,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 12.699607669,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 8.9118349691,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 9.4864781322,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 10.8364242454,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 15.1807492252,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 8.7633459832,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 13.1397449876,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 7.7925711951,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 16.3857666593,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 10.1579678472,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 14.6281793857,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 9.2023930332,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 15.3632354419,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 8.213533484,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新北市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 12.9365470621,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 11.716190714,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 16.0610912638,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 9.6993882875,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 15.5858381064,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 12.8387094731,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 15.952960332,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.9571009809,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 18.4134046089,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 10.7181592654,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 14.8319139951,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 7.2630575047,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 12.0944083955,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 11.9515745117,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 16.5714412612,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 7.5324359637,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 15.7932551676,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 7.5547136305,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 18.174835369,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 6.2371307615,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 17.3563599784,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 9.5231489792,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 16.2546264579,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 7.2435747051,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 14.4752183091,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 11.3475961632,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 16.0304449791,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 8.9474793541,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 15.0553499201,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 11.8044031914,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 16.9157310363,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.8647964871,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 17.1246863416,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 11.2806461535,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 14.3662213369,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 8.0891482298,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 10.5665770686,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 13.1762815288,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 16.2192958738,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 8.2741284579,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 14.6152579348,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 8.7440231754,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 18.0689268131,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 9.4068029323,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 15.9714202067,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 9.851535493,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 14.5355809853,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 7.4492198457,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "新竹縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 12.4682220166,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 12.6231775792,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 16.5782266389,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 9.2074555856,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 16.3644015694,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 10.326230449,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 18.2989757178,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 9.9899151317,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 18.0213369509,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 10.2750836593,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 13.9182317433,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 8.4515554497,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 10.8456775927,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 10.9120091521,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 16.6335588461,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 9.1669465542,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 15.0587085616,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 8.8646636549,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 16.336113833,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 8.2185098278,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 15.7752662679,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 9.6344475009,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 15.8899135693,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 7.7968465127,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "桃園市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 13.6644157835,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 13.1560223211,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 12.350640393,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 4.100707217,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 15.4729158348,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 10.609998035,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 13.9841698424,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 5.3712122015,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 18.7606749061,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 11.2037959154,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 13.0805659822,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 5.08841035,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 13.0435090029,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 10.4989222396,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 14.7776209823,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 5.6861045603,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 14.6373376101,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 8.0986800894,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 12.2563328926,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 5.3731396143,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 14.4705601109,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 10.6363204555,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 12.9042369604,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 5.8916680112,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "澎湖縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 15.3256436985,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 15.3460095301,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 18.3729635772,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 8.1546219956,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 19.5007745289,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 16.4563979424,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 19.9715853113,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.5287873068,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 22.6929753241,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 14.1247603979,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 16.5088443298,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 7.6387461327,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 12.6548460882,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 15.8414708965,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 20.7833976158,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 9.0976033442,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 16.9313939628,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 11.4912515028,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 17.7608606693,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 8.1462973381,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 18.4813914045,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 13.1746648976,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 16.2004978448,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 8.9831516172,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺中市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 15.849873569,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 11.6043399339,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 15.4271918098,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 9.2779885546,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 13.7724222196,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 9.3761986285,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 17.2434171349,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 9.2370080321,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 15.1911910791,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 8.8286588267,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 12.2743980956,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 8.6722261788,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 9.8764183609,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 11.1452398375,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 15.7374363009,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 9.4435775959,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 13.7813655824,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 7.2421140086,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 17.1104064167,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 9.91990242,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 14.7707273583,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 8.6525911846,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 14.9866817737,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 7.6997787946,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺北市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 13.1387145668,
+      "month_count": 3,
+      "min_valid_station_count": 5,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 20.3161320428,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 19.9980486997,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 7.2382844697,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 25.8125304263,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 16.8384774873,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 23.0267700835,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 7.9205999604,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 32.2073672311,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 19.2440808765,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 21.3043905711,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 7.1688874627,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 21.9504494807,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 18.0951675333,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 21.9799378394,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 7.3842838122,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 25.6121163449,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 15.8441851718,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 20.5100563677,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 9.0865846788,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 25.1129666508,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 14.6001157267,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 17.9773812473,
+      "month_count": 3,
+      "min_valid_station_count": 3,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 8.0320016353,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺南市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 23.7864280248,
+      "month_count": 3,
+      "min_valid_station_count": 4,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 7.9420759403,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 6.9219511415,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 5.2011193294,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 7.0782834531,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 5.9867720435,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 8.7040752344,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 5.0285200592,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 8.7284873696,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 5.1636153984,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 6.7001526309,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 4.5112156841,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 5.5303729536,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 6.0632505913,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 7.8800860673,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 5.1808715094,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 5.6328901482,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 4.6816508874,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 8.5656409072,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 3.8714129297,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 7.7294364693,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 6.5732219583,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 7.5226323371,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 4.8486353454,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "臺東縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 7.3953087052,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 8.6265270041,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 9.701659525,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 6.7168696647,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 8.3732107153,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 6.3874211745,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 9.5181286342,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 6.1961716071,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 9.5441785178,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 8.1932237543,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 8.3428636656,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 6.0741431614,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 7.1858380944,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 7.267756534,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 11.0433048578,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 6.4964968518,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 6.8734959294,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 4.3738647033,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 13.6603067679,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 5.1850474326,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 9.67326538,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 6.5834972189,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 8.4948797947,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 6.2126329665,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "花蓮縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 7.4306725303,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 12.7683078486,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 15.7513102808,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 7.6715679337,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 15.682707148,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 13.5111314311,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 17.4315487591,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 7.4004692532,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 17.2714759275,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 12.2771799641,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 13.9932017441,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 7.2685606279,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 10.4872027612,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 12.1946828191,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 18.4261865401,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 8.1281452529,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 13.7434030316,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 9.5116752958,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 16.3917084615,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 8.1904616467,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 14.1827962682,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 10.3150198058,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 13.7846750376,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 7.4751681908,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "苗栗縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 12.8634974022,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 16.6147693847,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 21.9406818208,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 10.2867092148,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 22.1701297199,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 12.7345112989,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 20.6260221419,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 10.5500265669,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 25.6459912192,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 13.7983103224,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 19.8490868411,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 9.7663385535,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 20.4970898312,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 13.0874143998,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 21.6955738275,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 10.9465217265,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 22.5614114114,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 13.0760440346,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 19.3802741389,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 10.7153764438,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 25.9480341449,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 13.0139779504,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 20.3313467205,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 10.6859123058,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "連江縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 23.8237473669,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 18.2924607731,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 22.4137788906,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 8.5925069785,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 23.0838012874,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 14.4732643281,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 20.6570258541,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 9.5502922118,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 28.6925830431,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 14.251561937,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 20.5621758549,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 7.4779392018,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 19.2239525293,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 16.3078215544,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 23.2778757306,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 10.3426358161,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 25.4657266725,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 12.2030970259,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 20.8461639964,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 9.4190888408,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 29.4182620448,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 14.5893553456,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 21.6245164219,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 9.7309656593,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "金門縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 26.4957718545,
+      "month_count": 3,
+      "min_valid_station_count": 1,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 21.5850769871,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 21.2247578463,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 6.6510828108,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 25.2357822088,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 19.7288432943,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 24.450686091,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 9.2569669658,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 31.2971931667,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 19.2262079386,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 21.6984101717,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 6.7889606435,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 19.0987737241,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 18.4762616394,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 25.4444356793,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 8.2516355371,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 25.1589141176,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 15.7514955579,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 21.9256615763,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 9.3465567972,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 25.0694946763,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 16.7278292827,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 19.6728110468,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 9.635953873,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "雲林縣",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 23.5625696272,
+      "month_count": 3,
+      "min_valid_station_count": 2,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2020,
+      "season": "autumn",
+      "pm25_mean": 23.0245425274,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2020,
+      "season": "spring",
+      "pm25_mean": 20.6244505342,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2020,
+      "season": "summer",
+      "pm25_mean": 7.8669445937,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2020,
+      "season": "winter",
+      "pm25_mean": 28.219917742,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2021,
+      "season": "autumn",
+      "pm25_mean": 19.5002200344,
+      "month_count": 3,
+      "min_valid_station_count": 7,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2021,
+      "season": "spring",
+      "pm25_mean": 23.6164948316,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2021,
+      "season": "summer",
+      "pm25_mean": 8.7955330302,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2021,
+      "season": "winter",
+      "pm25_mean": 33.6491283556,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2022,
+      "season": "autumn",
+      "pm25_mean": 20.9785591207,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2022,
+      "season": "spring",
+      "pm25_mean": 20.2936772199,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2022,
+      "season": "summer",
+      "pm25_mean": 7.1445532203,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2022,
+      "season": "winter",
+      "pm25_mean": 26.809010383,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2023,
+      "season": "autumn",
+      "pm25_mean": 17.5376696246,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2023,
+      "season": "spring",
+      "pm25_mean": 21.6492806168,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2023,
+      "season": "summer",
+      "pm25_mean": 8.0868560543,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2023,
+      "season": "winter",
+      "pm25_mean": 27.4645757067,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2024,
+      "season": "autumn",
+      "pm25_mean": 17.0968642856,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2024,
+      "season": "spring",
+      "pm25_mean": 19.9107083418,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2024,
+      "season": "summer",
+      "pm25_mean": 8.5119906073,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2024,
+      "season": "winter",
+      "pm25_mean": 27.1205471886,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2025,
+      "season": "autumn",
+      "pm25_mean": 16.7176334551,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2025,
+      "season": "spring",
+      "pm25_mean": 16.934337886,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2025,
+      "season": "summer",
+      "pm25_mean": 8.5194738857,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    },
+    {
+      "county_name": "高雄市",
+      "year": 2025,
+      "season": "winter",
+      "pm25_mean": 27.307121963,
+      "month_count": 3,
+      "min_valid_station_count": 8,
+      "complete_season": true
+    }
+  ],
+  "matrix": {
+    "records": [
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2021,
+        "pm25_mean": 17.51600422089342,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 13.36,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2021,
+        "pm25_mean": 18.279148242960204,
+        "expenditure_per_capita": 73.01874395043062,
+        "elderly_ratio_pct": 15.41,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2021,
+        "pm25_mean": 9.27540196376582,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 17.99,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2021,
+        "pm25_mean": 13.699045583824784,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 13.32,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2021,
+        "pm25_mean": 13.934220954705465,
+        "expenditure_per_capita": 8.669993942524592,
+        "elderly_ratio_pct": 17.79,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2021,
+        "pm25_mean": 18.36998454834804,
+        "expenditure_per_capita": 3.116312045438251,
+        "elderly_ratio_pct": 17.4,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2021,
+        "pm25_mean": 20.029733841204752,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 19.45,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2021,
+        "pm25_mean": 21.117953682118333,
+        "expenditure_per_capita": 4.522989500576006,
+        "elderly_ratio_pct": 19.7,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2021,
+        "pm25_mean": 19.406682088173334,
+        "expenditure_per_capita": 0.1621678599518361,
+        "elderly_ratio_pct": 21.1,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2021,
+        "pm25_mean": 15.513066283637244,
+        "expenditure_per_capita": 3.207200039779225,
+        "elderly_ratio_pct": 18.79,
+        "valid_station_count": 3,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2021,
+        "pm25_mean": 7.114049394221808,
+        "expenditure_per_capita": 70.68879870282024,
+        "elderly_ratio_pct": 18.15,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2021,
+        "pm25_mean": 7.909845650140318,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 18.3,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2021,
+        "pm25_mean": 12.318149038461538,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 17.7,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2021,
+        "pm25_mean": 11.89387564282375,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 18.48,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2021,
+        "pm25_mean": 14.073190598091692,
+        "expenditure_per_capita": 44.72428419936373,
+        "elderly_ratio_pct": 13.6,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2021,
+        "pm25_mean": 21.697755149271003,
+        "expenditure_per_capita": 61.229115277247885,
+        "elderly_ratio_pct": 17.0,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2021,
+        "pm25_mean": 12.771169500303214,
+        "expenditure_per_capita": 6.694678681172068,
+        "elderly_ratio_pct": 19.97,
+        "valid_station_count": 5,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2021,
+        "pm25_mean": 21.42407934544749,
+        "expenditure_per_capita": 5.74928106661187,
+        "elderly_ratio_pct": 17.54,
+        "valid_station_count": 8,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2021,
+        "pm25_mean": 12.427033299467,
+        "expenditure_per_capita": 0.4121640283095811,
+        "elderly_ratio_pct": 16.22,
+        "valid_station_count": 8,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2021,
+        "pm25_mean": 16.91646031127363,
+        "expenditure_per_capita": 0.7584885675797675,
+        "elderly_ratio_pct": 14.39,
+        "valid_station_count": 5,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2021,
+        "pm25_mean": 19.99018753532265,
+        "expenditure_per_capita": 0.2416679600377861,
+        "elderly_ratio_pct": 17.3,
+        "valid_station_count": 4,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2021,
+        "pm25_mean": 14.170639242654037,
+        "expenditure_per_capita": 7.921172016611578,
+        "elderly_ratio_pct": 13.6,
+        "valid_station_count": 4,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2022,
+        "pm25_mean": 15.98434081750144,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 14.0,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2022,
+        "pm25_mean": 15.379100011508804,
+        "expenditure_per_capita": 56.810219752999046,
+        "elderly_ratio_pct": 16.43,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2022,
+        "pm25_mean": 6.829804412784491,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 18.6,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2022,
+        "pm25_mean": 11.032857852221692,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 13.64,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2022,
+        "pm25_mean": 11.13306186921973,
+        "expenditure_per_capita": 13.092096903193978,
+        "elderly_ratio_pct": 18.3,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2022,
+        "pm25_mean": 14.995993236788646,
+        "expenditure_per_capita": 3.0716994890137554,
+        "elderly_ratio_pct": 17.97,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2022,
+        "pm25_mean": 15.501765456330563,
+        "expenditure_per_capita": 9.612277025406854,
+        "elderly_ratio_pct": 20.13,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2022,
+        "pm25_mean": 16.671556425857865,
+        "expenditure_per_capita": 9.382736126922174,
+        "elderly_ratio_pct": 20.12,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2022,
+        "pm25_mean": 16.795859564945914,
+        "expenditure_per_capita": 1.954285292876487,
+        "elderly_ratio_pct": 21.69,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2022,
+        "pm25_mean": 13.952511564809155,
+        "expenditure_per_capita": 4.720152547317338,
+        "elderly_ratio_pct": 19.48,
+        "valid_station_count": 3,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2022,
+        "pm25_mean": 5.466266866566716,
+        "expenditure_per_capita": 72.97072232076066,
+        "elderly_ratio_pct": 18.74,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2022,
+        "pm25_mean": 7.437982264194403,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 19.05,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2022,
+        "pm25_mean": 10.580426021876798,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 18.26,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2022,
+        "pm25_mean": 9.93195780688536,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 19.3,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2022,
+        "pm25_mean": 11.2278612716763,
+        "expenditure_per_capita": 62.07884227346162,
+        "elderly_ratio_pct": 14.16,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2022,
+        "pm25_mean": 17.358534055549153,
+        "expenditure_per_capita": 24.292190899271272,
+        "elderly_ratio_pct": 17.69,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2022,
+        "pm25_mean": 9.913231287454954,
+        "expenditure_per_capita": 69.70585899597731,
+        "elderly_ratio_pct": 20.91,
+        "valid_station_count": 5,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2022,
+        "pm25_mean": 18.73634620545025,
+        "expenditure_per_capita": 5.7849000984921215,
+        "elderly_ratio_pct": 18.33,
+        "valid_station_count": 8,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2022,
+        "pm25_mean": 9.87959688247221,
+        "expenditure_per_capita": 1.5825101469109015,
+        "elderly_ratio_pct": 17.05,
+        "valid_station_count": 8,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2022,
+        "pm25_mean": 12.728704337418955,
+        "expenditure_per_capita": 2.79556390766396,
+        "elderly_ratio_pct": 15.08,
+        "valid_station_count": 5,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2022,
+        "pm25_mean": 17.39410090453401,
+        "expenditure_per_capita": 3.266060333610901,
+        "elderly_ratio_pct": 18.03,
+        "valid_station_count": 4,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2022,
+        "pm25_mean": 10.838776194166003,
+        "expenditure_per_capita": 4.3831504682957965,
+        "elderly_ratio_pct": 14.28,
+        "valid_station_count": 4,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2023,
+        "pm25_mean": 17.032228360957642,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 14.89,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2023,
+        "pm25_mean": 18.8112708453134,
+        "expenditure_per_capita": 31.71718152744729,
+        "elderly_ratio_pct": 17.29,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2023,
+        "pm25_mean": 8.591021120830012,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 19.23,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2023,
+        "pm25_mean": 13.037856615293512,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 14.01,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2023,
+        "pm25_mean": 13.098721260249151,
+        "expenditure_per_capita": 19.716597296918117,
+        "elderly_ratio_pct": 18.81,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2023,
+        "pm25_mean": 17.683170215038047,
+        "expenditure_per_capita": 3.809376230783634,
+        "elderly_ratio_pct": 18.67,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2023,
+        "pm25_mean": 17.725295653667338,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 20.83,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2023,
+        "pm25_mean": 19.292177030058347,
+        "expenditure_per_capita": 12.54192773568998,
+        "elderly_ratio_pct": 20.63,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2023,
+        "pm25_mean": 18.767494737699657,
+        "expenditure_per_capita": 2.0637279181112764,
+        "elderly_ratio_pct": 22.36,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2023,
+        "pm25_mean": 14.045629006471708,
+        "expenditure_per_capita": 4.755992789909899,
+        "elderly_ratio_pct": 20.14,
+        "valid_station_count": 3,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2023,
+        "pm25_mean": 6.195858398889403,
+        "expenditure_per_capita": 74.05078848844684,
+        "elderly_ratio_pct": 19.39,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2023,
+        "pm25_mean": 7.933655839668279,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 19.79,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2023,
+        "pm25_mean": 11.38317541021493,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 18.97,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2023,
+        "pm25_mean": 11.627237627237628,
+        "expenditure_per_capita": 1058.3704848794357,
+        "elderly_ratio_pct": 20.24,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2023,
+        "pm25_mean": 12.941013505713956,
+        "expenditure_per_capita": 48.34875951585519,
+        "elderly_ratio_pct": 14.76,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2023,
+        "pm25_mean": 18.887231089521165,
+        "expenditure_per_capita": 40.85983974748088,
+        "elderly_ratio_pct": 18.37,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2023,
+        "pm25_mean": 12.52687420506932,
+        "expenditure_per_capita": 69.12893339904757,
+        "elderly_ratio_pct": 22.02,
+        "valid_station_count": 5,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2023,
+        "pm25_mean": 18.65183456844965,
+        "expenditure_per_capita": 6.253239204204911,
+        "elderly_ratio_pct": 19.1,
+        "valid_station_count": 8,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2023,
+        "pm25_mean": 11.979290432109035,
+        "expenditure_per_capita": 2.544096686067229,
+        "elderly_ratio_pct": 18.02,
+        "valid_station_count": 8,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2023,
+        "pm25_mean": 15.62765022081796,
+        "expenditure_per_capita": 2.812458163630671,
+        "elderly_ratio_pct": 15.79,
+        "valid_station_count": 5,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2023,
+        "pm25_mean": 18.21205644214644,
+        "expenditure_per_capita": 4.215713789540127,
+        "elderly_ratio_pct": 18.77,
+        "valid_station_count": 4,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2023,
+        "pm25_mean": 12.928546318042333,
+        "expenditure_per_capita": 3.754134402326701,
+        "elderly_ratio_pct": 15.06,
+        "valid_station_count": 4,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2024,
+        "pm25_mean": 17.313424214417743,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 16.09,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2024,
+        "pm25_mean": 17.948986642100415,
+        "expenditure_per_capita": 87.65259294851707,
+        "elderly_ratio_pct": 18.25,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2024,
+        "pm25_mean": 8.710857690883472,
+        "expenditure_per_capita": 3.7599173664105145,
+        "elderly_ratio_pct": 19.95,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2024,
+        "pm25_mean": 13.042849278901286,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 14.48,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2024,
+        "pm25_mean": 12.069454691593876,
+        "expenditure_per_capita": 22.58780078595638,
+        "elderly_ratio_pct": 19.55,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2024,
+        "pm25_mean": 15.585852605258603,
+        "expenditure_per_capita": 3.38996879270606,
+        "elderly_ratio_pct": 19.49,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2024,
+        "pm25_mean": 16.935922247722726,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 21.74,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2024,
+        "pm25_mean": 18.02278874589981,
+        "expenditure_per_capita": 9.366262319133329,
+        "elderly_ratio_pct": 21.1,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2024,
+        "pm25_mean": 16.765622940423043,
+        "expenditure_per_capita": 2.297477369847907,
+        "elderly_ratio_pct": 23.2,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2024,
+        "pm25_mean": 13.974898346385658,
+        "expenditure_per_capita": 5.459689650410079,
+        "elderly_ratio_pct": 20.97,
+        "valid_station_count": 3,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2024,
+        "pm25_mean": 6.211261105342103,
+        "expenditure_per_capita": 327.1017367602358,
+        "elderly_ratio_pct": 20.11,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2024,
+        "pm25_mean": 8.19139859333564,
+        "expenditure_per_capita": 116.7946628447494,
+        "elderly_ratio_pct": 20.65,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2024,
+        "pm25_mean": 10.060458651841556,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 19.9,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2024,
+        "pm25_mean": 9.983113578533423,
+        "expenditure_per_capita": 1930.5391474680516,
+        "elderly_ratio_pct": 21.26,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2024,
+        "pm25_mean": 12.316007359705612,
+        "expenditure_per_capita": 10.285581814443992,
+        "elderly_ratio_pct": 15.39,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2024,
+        "pm25_mean": 17.205672944418925,
+        "expenditure_per_capita": 81.15128329334762,
+        "elderly_ratio_pct": 19.11,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2024,
+        "pm25_mean": 12.269337425148397,
+        "expenditure_per_capita": 48.531255557799305,
+        "elderly_ratio_pct": 23.06,
+        "valid_station_count": 5,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2024,
+        "pm25_mean": 18.167317367159377,
+        "expenditure_per_capita": 6.876296948245083,
+        "elderly_ratio_pct": 19.93,
+        "valid_station_count": 8,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2024,
+        "pm25_mean": 12.242338312903728,
+        "expenditure_per_capita": 5.907337309775807,
+        "elderly_ratio_pct": 18.99,
+        "valid_station_count": 8,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2024,
+        "pm25_mean": 13.971065222119355,
+        "expenditure_per_capita": 2.595957982256176,
+        "elderly_ratio_pct": 16.58,
+        "valid_station_count": 5,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2024,
+        "pm25_mean": 17.655044257786926,
+        "expenditure_per_capita": 4.455919911807004,
+        "elderly_ratio_pct": 19.59,
+        "valid_station_count": 4,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2024,
+        "pm25_mean": 12.294366521071506,
+        "expenditure_per_capita": 6.708149323882859,
+        "elderly_ratio_pct": 15.88,
+        "valid_station_count": 4,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2025,
+        "pm25_mean": 17.048708920187792,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 17.14,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2025,
+        "pm25_mean": 18.028284460863546,
+        "expenditure_per_capita": 51.90470379648705,
+        "elderly_ratio_pct": 19.69,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2025,
+        "pm25_mean": 8.877426454609182,
+        "expenditure_per_capita": 4.5177773425677,
+        "elderly_ratio_pct": 20.77,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2025,
+        "pm25_mean": 11.069669757117005,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 15.08,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2025,
+        "pm25_mean": 11.113423448711426,
+        "expenditure_per_capita": 23.694773067857493,
+        "elderly_ratio_pct": 20.23,
+        "valid_station_count": 2,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2025,
+        "pm25_mean": 14.365242797841091,
+        "expenditure_per_capita": 6.969061465568672,
+        "elderly_ratio_pct": 20.37,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2025,
+        "pm25_mean": 15.097112855800365,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 22.66,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2025,
+        "pm25_mean": 17.389687671515972,
+        "expenditure_per_capita": 41.98995681954688,
+        "elderly_ratio_pct": 21.76,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2025,
+        "pm25_mean": 15.356814233039762,
+        "expenditure_per_capita": 4.315473360088423,
+        "elderly_ratio_pct": 24.11,
+        "valid_station_count": 2,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2025,
+        "pm25_mean": 13.078323854562896,
+        "expenditure_per_capita": 6.32145998240985,
+        "elderly_ratio_pct": 21.84,
+        "valid_station_count": 3,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": true
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2025,
+        "pm25_mean": 6.584417079065485,
+        "expenditure_per_capita": 242.9915514592934,
+        "elderly_ratio_pct": 20.93,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2025,
+        "pm25_mean": 7.1892203155591385,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 21.52,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2025,
+        "pm25_mean": 11.207925407925408,
+        "expenditure_per_capita": 0.0,
+        "elderly_ratio_pct": 21.03,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2025,
+        "pm25_mean": 9.443970486511413,
+        "expenditure_per_capita": 697.420491557265,
+        "elderly_ratio_pct": 22.28,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2025,
+        "pm25_mean": 11.852859778597786,
+        "expenditure_per_capita": 15.8006758239347,
+        "elderly_ratio_pct": 16.16,
+        "valid_station_count": 1,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2025,
+        "pm25_mean": 15.49063583815029,
+        "expenditure_per_capita": 42.14196152787547,
+        "elderly_ratio_pct": 19.9,
+        "valid_station_count": 1,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2025,
+        "pm25_mean": 11.096179720171529,
+        "expenditure_per_capita": 49.73299933142229,
+        "elderly_ratio_pct": 24.18,
+        "valid_station_count": 5,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2025,
+        "pm25_mean": 17.345302466861728,
+        "expenditure_per_capita": 7.232545350545972,
+        "elderly_ratio_pct": 20.79,
+        "valid_station_count": 8,
+        "quadrant": "high_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2025,
+        "pm25_mean": 11.427933551861267,
+        "expenditure_per_capita": 8.554869165114686,
+        "elderly_ratio_pct": 19.95,
+        "valid_station_count": 8,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2025,
+        "pm25_mean": 13.560669517447865,
+        "expenditure_per_capita": 3.434589580141295,
+        "elderly_ratio_pct": 17.4,
+        "valid_station_count": 5,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2025,
+        "pm25_mean": 16.129836381015032,
+        "expenditure_per_capita": 3.993032032246554,
+        "elderly_ratio_pct": 20.48,
+        "valid_station_count": 4,
+        "quadrant": "high_pollution_low_spending",
+        "priority_observation": false
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2025,
+        "pm25_mean": 11.736009016621365,
+        "expenditure_per_capita": 9.747331967223555,
+        "elderly_ratio_pct": 16.72,
+        "valid_station_count": 4,
+        "quadrant": "low_pollution_high_spending",
+        "priority_observation": false
+      }
+    ],
+    "thresholds": [
+      {
+        "year": 2021,
+        "pm25_median": 14.84185276314564,
+        "per_capita_median": 1.9374003065090093,
+        "elderly_median": 17.619999999999997
+      },
+      {
+        "year": 2022,
+        "pm25_median": 11.978282804547629,
+        "per_capita_median": 3.8246054009533488,
+        "elderly_median": 18.28
+      },
+      {
+        "year": 2023,
+        "pm25_median": 13.57217513336043,
+        "per_capita_median": 4.0125450101618805,
+        "elderly_median": 18.89
+      },
+      {
+        "year": 2024,
+        "pm25_median": 13.506957250510322,
+        "per_capita_median": 6.307743316829333,
+        "elderly_median": 19.744999999999997
+      },
+      {
+        "year": 2025,
+        "pm25_median": 12.465591816580341,
+        "per_capita_median": 7.100803408057322,
+        "elderly_median": 20.625
+      }
+    ],
+    "rule": "annual county medians; priority means high PM2.5, high elderly ratio, and below-median per-capita spending"
+  },
+  "lagged": {
+    "records": [
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 17.5160042209,
+        "next_pm25_mean": 15.9843408175,
+        "next_year_pm25_change": -1.5316634034
+      },
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 15.9843408175,
+        "next_pm25_mean": 17.032228361,
+        "next_year_pm25_change": 1.0478875435
+      },
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 17.032228361,
+        "next_pm25_mean": 17.3134242144,
+        "next_year_pm25_change": 0.2811958535
+      },
+      {
+        "county_code": "09007",
+        "county_name": "連江縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 17.3134242144,
+        "next_pm25_mean": 17.0487089202,
+        "next_year_pm25_change": -0.2647152942
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 10335000,
+        "expenditure_per_capita": 73.0187439504,
+        "pm25_mean": 18.279148243,
+        "next_pm25_mean": 15.3791000115,
+        "next_year_pm25_change": -2.9000482315
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 8027000,
+        "expenditure_per_capita": 56.810219753,
+        "pm25_mean": 15.3791000115,
+        "next_pm25_mean": 18.8112708453,
+        "next_year_pm25_change": 3.4321708338
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 4572000,
+        "expenditure_per_capita": 31.7171815274,
+        "pm25_mean": 18.8112708453,
+        "next_pm25_mean": 17.9489866421,
+        "next_year_pm25_change": -0.8622842032
+      },
+      {
+        "county_code": "09020",
+        "county_name": "金門縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 12587000,
+        "expenditure_per_capita": 87.6525929485,
+        "pm25_mean": 17.9489866421,
+        "next_pm25_mean": 18.0282844609,
+        "next_year_pm25_change": 0.0792978188
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 9.2754019638,
+        "next_pm25_mean": 6.8298044128,
+        "next_year_pm25_change": -2.445597551
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 6.8298044128,
+        "next_pm25_mean": 8.5910211208,
+        "next_year_pm25_change": 1.761216708
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 8.5910211208,
+        "next_pm25_mean": 8.7108576909,
+        "next_year_pm25_change": 0.1198365701
+      },
+      {
+        "county_code": "10002",
+        "county_name": "宜蘭縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 1689000,
+        "expenditure_per_capita": 3.7599173664,
+        "pm25_mean": 8.7108576909,
+        "next_pm25_mean": 8.8774264546,
+        "next_year_pm25_change": 0.1665687637
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 13.6990455838,
+        "next_pm25_mean": 11.0328578522,
+        "next_year_pm25_change": -2.6661877316
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 11.0328578522,
+        "next_pm25_mean": 13.0378566153,
+        "next_year_pm25_change": 2.0049987631
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 13.0378566153,
+        "next_pm25_mean": 13.0428492789,
+        "next_year_pm25_change": 0.0049926636
+      },
+      {
+        "county_code": "10004",
+        "county_name": "新竹縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 13.0428492789,
+        "next_pm25_mean": 11.0696697571,
+        "next_year_pm25_change": -1.9731795218
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 4666000,
+        "expenditure_per_capita": 8.6699939425,
+        "pm25_mean": 13.9342209547,
+        "next_pm25_mean": 11.1330618692,
+        "next_year_pm25_change": -2.8011590855
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 7006000,
+        "expenditure_per_capita": 13.0920969032,
+        "pm25_mean": 11.1330618692,
+        "next_pm25_mean": 13.0987212602,
+        "next_year_pm25_change": 1.965659391
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 10540000,
+        "expenditure_per_capita": 19.7165972969,
+        "pm25_mean": 13.0987212602,
+        "next_pm25_mean": 12.0694546916,
+        "next_year_pm25_change": -1.0292665687
+      },
+      {
+        "county_code": "10005",
+        "county_name": "苗栗縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 12036000,
+        "expenditure_per_capita": 22.587800786,
+        "pm25_mean": 12.0694546916,
+        "next_pm25_mean": 11.1134234487,
+        "next_year_pm25_change": -0.9560312429
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 3912000,
+        "expenditure_per_capita": 3.1163120454,
+        "pm25_mean": 18.3699845483,
+        "next_pm25_mean": 14.9959932368,
+        "next_year_pm25_change": -3.3739913116
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 3825000,
+        "expenditure_per_capita": 3.071699489,
+        "pm25_mean": 14.9959932368,
+        "next_pm25_mean": 17.683170215,
+        "next_year_pm25_change": 2.6871769782
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 4720000,
+        "expenditure_per_capita": 3.8093762308,
+        "pm25_mean": 17.683170215,
+        "next_pm25_mean": 15.5858526053,
+        "next_year_pm25_change": -2.0973176098
+      },
+      {
+        "county_code": "10007",
+        "county_name": "彰化縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 4155000,
+        "expenditure_per_capita": 3.3899687927,
+        "pm25_mean": 15.5858526053,
+        "next_pm25_mean": 14.3652427978,
+        "next_year_pm25_change": -1.2206098074
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 20.0297338412,
+        "next_pm25_mean": 15.5017654563,
+        "next_year_pm25_change": -4.5279683849
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 4610000,
+        "expenditure_per_capita": 9.6122770254,
+        "pm25_mean": 15.5017654563,
+        "next_pm25_mean": 17.7252956537,
+        "next_year_pm25_change": 2.2235301973
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 17.7252956537,
+        "next_pm25_mean": 16.9359222477,
+        "next_year_pm25_change": -0.7893734059
+      },
+      {
+        "county_code": "10008",
+        "county_name": "南投縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 16.9359222477,
+        "next_pm25_mean": 15.0971128558,
+        "next_year_pm25_change": -1.8388093919
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 3031000,
+        "expenditure_per_capita": 4.5229895006,
+        "pm25_mean": 21.1179536821,
+        "next_pm25_mean": 16.6715564259,
+        "next_year_pm25_change": -4.4463972563
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 6231000,
+        "expenditure_per_capita": 9.3827361269,
+        "pm25_mean": 16.6715564259,
+        "next_pm25_mean": 19.2921770301,
+        "next_year_pm25_change": 2.6206206042
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 8271000,
+        "expenditure_per_capita": 12.5419277357,
+        "pm25_mean": 19.2921770301,
+        "next_pm25_mean": 18.0227887459,
+        "next_year_pm25_change": -1.2693882842
+      },
+      {
+        "county_code": "10009",
+        "county_name": "雲林縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 6167000,
+        "expenditure_per_capita": 9.3662623191,
+        "pm25_mean": 18.0227887459,
+        "next_pm25_mean": 17.3896876715,
+        "next_year_pm25_change": -0.6331010744
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 80000,
+        "expenditure_per_capita": 0.16216786,
+        "pm25_mean": 19.4066820882,
+        "next_pm25_mean": 16.7958595649,
+        "next_year_pm25_change": -2.6108225232
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 954000,
+        "expenditure_per_capita": 1.9542852929,
+        "pm25_mean": 16.7958595649,
+        "next_pm25_mean": 18.7674947377,
+        "next_year_pm25_change": 1.9716351728
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 1000000,
+        "expenditure_per_capita": 2.0637279181,
+        "pm25_mean": 18.7674947377,
+        "next_pm25_mean": 16.7656229404,
+        "next_year_pm25_change": -2.0018717973
+      },
+      {
+        "county_code": "10010",
+        "county_name": "嘉義縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 1100000,
+        "expenditure_per_capita": 2.2974773698,
+        "pm25_mean": 16.7656229404,
+        "next_pm25_mean": 15.356814233,
+        "next_year_pm25_change": -1.4088087074
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 2580000,
+        "expenditure_per_capita": 3.2072000398,
+        "pm25_mean": 15.5130662836,
+        "next_pm25_mean": 13.9525115648,
+        "next_year_pm25_change": -1.5605547188
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 3770000,
+        "expenditure_per_capita": 4.7201525473,
+        "pm25_mean": 13.9525115648,
+        "next_pm25_mean": 14.0456290065,
+        "next_year_pm25_change": 0.0931174417
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 3781000,
+        "expenditure_per_capita": 4.7559927899,
+        "pm25_mean": 14.0456290065,
+        "next_pm25_mean": 13.9748983464,
+        "next_year_pm25_change": -0.0707306601
+      },
+      {
+        "county_code": "10013",
+        "county_name": "屏東縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 4309000,
+        "expenditure_per_capita": 5.4596896504,
+        "pm25_mean": 13.9748983464,
+        "next_pm25_mean": 13.0783238546,
+        "next_year_pm25_change": -0.8965744918
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 15084000,
+        "expenditure_per_capita": 70.6887987028,
+        "pm25_mean": 7.1140493942,
+        "next_pm25_mean": 5.4662668666,
+        "next_year_pm25_change": -1.6477825277
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 15510000,
+        "expenditure_per_capita": 72.9707223208,
+        "pm25_mean": 5.4662668666,
+        "next_pm25_mean": 6.1958583989,
+        "next_year_pm25_change": 0.7295915323
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 15665000,
+        "expenditure_per_capita": 74.0507884884,
+        "pm25_mean": 6.1958583989,
+        "next_pm25_mean": 6.2112611053,
+        "next_year_pm25_change": 0.0154027065
+      },
+      {
+        "county_code": "10014",
+        "county_name": "臺東縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 68763000,
+        "expenditure_per_capita": 327.1017367602,
+        "pm25_mean": 6.2112611053,
+        "next_pm25_mean": 6.5844170791,
+        "next_year_pm25_change": 0.3731559737
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 7.9098456501,
+        "next_pm25_mean": 7.4379822642,
+        "next_year_pm25_change": -0.4718633859
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 7.4379822642,
+        "next_pm25_mean": 7.9336558397,
+        "next_year_pm25_change": 0.4956735755
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 7.9336558397,
+        "next_pm25_mean": 8.1913985933,
+        "next_year_pm25_change": 0.2577427537
+      },
+      {
+        "county_code": "10015",
+        "county_name": "花蓮縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 36834000,
+        "expenditure_per_capita": 116.7946628447,
+        "pm25_mean": 8.1913985933,
+        "next_pm25_mean": 7.1892203156,
+        "next_year_pm25_change": -1.0021782778
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 12.3181490385,
+        "next_pm25_mean": 10.5804260219,
+        "next_year_pm25_change": -1.7377230166
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 10.5804260219,
+        "next_pm25_mean": 11.3831754102,
+        "next_year_pm25_change": 0.8027493883
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 11.3831754102,
+        "next_pm25_mean": 10.0604586518,
+        "next_year_pm25_change": -1.3227167584
+      },
+      {
+        "county_code": "10016",
+        "county_name": "澎湖縣",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 10.0604586518,
+        "next_pm25_mean": 11.2079254079,
+        "next_year_pm25_change": 1.1474667561
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 11.8938756428,
+        "next_pm25_mean": 9.9319578069,
+        "next_year_pm25_change": -1.9619178359
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 0,
+        "expenditure_per_capita": 0.0,
+        "pm25_mean": 9.9319578069,
+        "next_pm25_mean": 11.6272376272,
+        "next_year_pm25_change": 1.6952798204
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 383400000,
+        "expenditure_per_capita": 1058.3704848794,
+        "pm25_mean": 11.6272376272,
+        "next_pm25_mean": 9.9831135785,
+        "next_year_pm25_change": -1.6441240487
+      },
+      {
+        "county_code": "10017",
+        "county_name": "基隆市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 697776000,
+        "expenditure_per_capita": 1930.5391474681,
+        "pm25_mean": 9.9831135785,
+        "next_pm25_mean": 9.4439704865,
+        "next_year_pm25_change": -0.539143092
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 20244000,
+        "expenditure_per_capita": 44.7242841994,
+        "pm25_mean": 14.0731905981,
+        "next_pm25_mean": 11.2278612717,
+        "next_year_pm25_change": -2.8453293264
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 28089000,
+        "expenditure_per_capita": 62.0788422735,
+        "pm25_mean": 11.2278612717,
+        "next_pm25_mean": 12.9410135057,
+        "next_year_pm25_change": 1.713152234
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 22070000,
+        "expenditure_per_capita": 48.3487595159,
+        "pm25_mean": 12.9410135057,
+        "next_pm25_mean": 12.3160073597,
+        "next_year_pm25_change": -0.625006146
+      },
+      {
+        "county_code": "10018",
+        "county_name": "新竹市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 4703000,
+        "expenditure_per_capita": 10.2855818144,
+        "pm25_mean": 12.3160073597,
+        "next_pm25_mean": 11.8528597786,
+        "next_year_pm25_change": -0.4631475811
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 16209000,
+        "expenditure_per_capita": 61.2291152772,
+        "pm25_mean": 21.6977551493,
+        "next_pm25_mean": 17.3585340555,
+        "next_year_pm25_change": -4.3392210937
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 6387000,
+        "expenditure_per_capita": 24.2921908993,
+        "pm25_mean": 17.3585340555,
+        "next_pm25_mean": 18.8872310895,
+        "next_year_pm25_change": 1.528697034
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 10770000,
+        "expenditure_per_capita": 40.8598397475,
+        "pm25_mean": 18.8872310895,
+        "next_pm25_mean": 17.2056729444,
+        "next_year_pm25_change": -1.6815581451
+      },
+      {
+        "county_code": "10020",
+        "county_name": "嘉義市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 21276000,
+        "expenditure_per_capita": 81.1512832933,
+        "pm25_mean": 17.2056729444,
+        "next_pm25_mean": 15.4906358382,
+        "next_year_pm25_change": -1.7150371063
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 16900000,
+        "expenditure_per_capita": 6.6946786812,
+        "pm25_mean": 12.7711695003,
+        "next_pm25_mean": 9.9132312875,
+        "next_year_pm25_change": -2.8579382128
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 172918000,
+        "expenditure_per_capita": 69.705858996,
+        "pm25_mean": 9.9132312875,
+        "next_pm25_mean": 12.5268742051,
+        "next_year_pm25_change": 2.6136429176
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 173644000,
+        "expenditure_per_capita": 69.128933399,
+        "pm25_mean": 12.5268742051,
+        "next_pm25_mean": 12.2693374251,
+        "next_year_pm25_change": -0.2575367799
+      },
+      {
+        "county_code": "63000",
+        "county_name": "臺北市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 120885000,
+        "expenditure_per_capita": 48.5312555578,
+        "pm25_mean": 12.2693374251,
+        "next_pm25_mean": 11.0961797202,
+        "next_year_pm25_change": -1.173157705
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 15780000,
+        "expenditure_per_capita": 5.7492810666,
+        "pm25_mean": 21.4240793454,
+        "next_pm25_mean": 18.7363462055,
+        "next_year_pm25_change": -2.68773314
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 15782000,
+        "expenditure_per_capita": 5.7849000985,
+        "pm25_mean": 18.7363462055,
+        "next_pm25_mean": 18.6518345684,
+        "next_year_pm25_change": -0.084511637
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 17121000,
+        "expenditure_per_capita": 6.2532392042,
+        "pm25_mean": 18.6518345684,
+        "next_pm25_mean": 18.1673173672,
+        "next_year_pm25_change": -0.4845172013
+      },
+      {
+        "county_code": "64000",
+        "county_name": "高雄市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 18782000,
+        "expenditure_per_capita": 6.8762969482,
+        "pm25_mean": 18.1673173672,
+        "next_pm25_mean": 17.3453024669,
+        "next_year_pm25_change": -0.8220149003
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 1652000,
+        "expenditure_per_capita": 0.4121640283,
+        "pm25_mean": 12.4270332995,
+        "next_pm25_mean": 9.8795968825,
+        "next_year_pm25_change": -2.547436417
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 6323000,
+        "expenditure_per_capita": 1.5825101469,
+        "pm25_mean": 9.8795968825,
+        "next_pm25_mean": 11.9792904321,
+        "next_year_pm25_change": 2.0996935496
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 10281000,
+        "expenditure_per_capita": 2.5440966861,
+        "pm25_mean": 11.9792904321,
+        "next_pm25_mean": 12.2423383129,
+        "next_year_pm25_change": 0.2630478808
+      },
+      {
+        "county_code": "65000",
+        "county_name": "新北市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 23907000,
+        "expenditure_per_capita": 5.9073373098,
+        "pm25_mean": 12.2423383129,
+        "next_pm25_mean": 11.4279335519,
+        "next_year_pm25_change": -0.814404761
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 2134000,
+        "expenditure_per_capita": 0.7584885676,
+        "pm25_mean": 16.9164603113,
+        "next_pm25_mean": 12.7287043374,
+        "next_year_pm25_change": -4.1877559739
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 7868000,
+        "expenditure_per_capita": 2.7955639077,
+        "pm25_mean": 12.7287043374,
+        "next_pm25_mean": 15.6276502208,
+        "next_year_pm25_change": 2.8989458834
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 8004000,
+        "expenditure_per_capita": 2.8124581636,
+        "pm25_mean": 15.6276502208,
+        "next_pm25_mean": 13.9710652221,
+        "next_year_pm25_change": -1.6565849987
+      },
+      {
+        "county_code": "66000",
+        "county_name": "臺中市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 7426000,
+        "expenditure_per_capita": 2.5959579823,
+        "pm25_mean": 13.9710652221,
+        "next_pm25_mean": 13.5606695174,
+        "next_year_pm25_change": -0.4103957047
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 450000,
+        "expenditure_per_capita": 0.24166796,
+        "pm25_mean": 19.9901875353,
+        "next_pm25_mean": 17.3941009045,
+        "next_year_pm25_change": -2.5960866308
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 6052000,
+        "expenditure_per_capita": 3.2660603336,
+        "pm25_mean": 17.3941009045,
+        "next_pm25_mean": 18.2120564421,
+        "next_year_pm25_change": 0.8179555376
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 7841000,
+        "expenditure_per_capita": 4.2157137895,
+        "pm25_mean": 18.2120564421,
+        "next_pm25_mean": 17.6550442578,
+        "next_year_pm25_change": -0.5570121844
+      },
+      {
+        "county_code": "67000",
+        "county_name": "臺南市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 8282000,
+        "expenditure_per_capita": 4.4559199118,
+        "pm25_mean": 17.6550442578,
+        "next_pm25_mean": 16.129836381,
+        "next_year_pm25_change": -1.5252078768
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2021,
+        "next_year": 2022,
+        "air_expenditure_ntd": 18000000,
+        "expenditure_per_capita": 7.9211720166,
+        "pm25_mean": 14.1706392427,
+        "next_pm25_mean": 10.8387761942,
+        "next_year_pm25_change": -3.3318630485
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2022,
+        "next_year": 2023,
+        "air_expenditure_ntd": 10000000,
+        "expenditure_per_capita": 4.3831504683,
+        "pm25_mean": 10.8387761942,
+        "next_pm25_mean": 12.928546318,
+        "next_year_pm25_change": 2.0897701239
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2023,
+        "next_year": 2024,
+        "air_expenditure_ntd": 8700000,
+        "expenditure_per_capita": 3.7541344023,
+        "pm25_mean": 12.928546318,
+        "next_pm25_mean": 12.2943665211,
+        "next_year_pm25_change": -0.634179797
+      },
+      {
+        "county_code": "68000",
+        "county_name": "桃園市",
+        "year": 2024,
+        "next_year": 2025,
+        "air_expenditure_ntd": 15688000,
+        "expenditure_per_capita": 6.7081493239,
+        "pm25_mean": 12.2943665211,
+        "next_pm25_mean": 11.7360090166,
+        "next_year_pm25_change": -0.5583575045
+      }
+    ],
+    "correlations": [
+      {
+        "expenditure_year": 2021,
+        "outcome_year": 2022,
+        "total_expenditure": {
+          "coefficient": -0.4562,
+          "p_value": 0.0329,
+          "sample_size": 22,
+          "status": "calculated"
+        },
+        "per_capita_expenditure": {
+          "coefficient": -0.4022,
+          "p_value": 0.0635,
+          "sample_size": 22,
+          "status": "calculated"
+        }
+      },
+      {
+        "expenditure_year": 2022,
+        "outcome_year": 2023,
+        "total_expenditure": {
+          "coefficient": 0.2224,
+          "p_value": 0.3198,
+          "sample_size": 22,
+          "status": "calculated"
+        },
+        "per_capita_expenditure": {
+          "coefficient": 0.162,
+          "p_value": 0.4714,
+          "sample_size": 22,
+          "status": "calculated"
+        }
+      },
+      {
+        "expenditure_year": 2023,
+        "outcome_year": 2024,
+        "total_expenditure": {
+          "coefficient": -0.1854,
+          "p_value": 0.4089,
+          "sample_size": 22,
+          "status": "calculated"
+        },
+        "per_capita_expenditure": {
+          "coefficient": -0.2572,
+          "p_value": 0.2479,
+          "sample_size": 22,
+          "status": "calculated"
+        }
+      },
+      {
+        "expenditure_year": 2024,
+        "outcome_year": 2025,
+        "total_expenditure": {
+          "coefficient": 0.0668,
+          "p_value": 0.7677,
+          "sample_size": 22,
+          "status": "calculated"
+        },
+        "per_capita_expenditure": {
+          "coefficient": 0.1552,
+          "p_value": 0.4905,
+          "sample_size": 22,
+          "status": "calculated"
+        }
+      }
+    ],
+    "interpretation": "exploratory association only; expenditure year t compared with PM2.5 change from t to t+1"
+  },
+  "sensitivity": [
+    {
+      "year": 2021,
+      "all_counties": {
+        "coefficient": 0.2255,
+        "p_value": 0.313,
+        "sample_size": 22,
+        "status": "calculated"
+      },
+      "multi_station_counties": {
+        "coefficient": 0.0552,
+        "p_value": 0.8514,
+        "sample_size": 14,
+        "status": "calculated"
+      },
+      "single_station_count": 8
+    },
+    {
+      "year": 2022,
+      "all_counties": {
+        "coefficient": 0.1876,
+        "p_value": 0.4031,
+        "sample_size": 22,
+        "status": "calculated"
+      },
+      "multi_station_counties": {
+        "coefficient": 0.2662,
+        "p_value": 0.3576,
+        "sample_size": 14,
+        "status": "calculated"
+      },
+      "single_station_count": 8
+    },
+    {
+      "year": 2023,
+      "all_counties": {
+        "coefficient": 0.0947,
+        "p_value": 0.6752,
+        "sample_size": 22,
+        "status": "calculated"
+      },
+      "multi_station_counties": {
+        "coefficient": 0.1921,
+        "p_value": 0.5107,
+        "sample_size": 14,
+        "status": "calculated"
+      },
+      "single_station_count": 8
+    },
+    {
+      "year": 2024,
+      "all_counties": {
+        "coefficient": -0.2633,
+        "p_value": 0.2364,
+        "sample_size": 22,
+        "status": "calculated"
+      },
+      "multi_station_counties": {
+        "coefficient": -0.1584,
+        "p_value": 0.5886,
+        "sample_size": 14,
+        "status": "calculated"
+      },
+      "single_station_count": 8
+    },
+    {
+      "year": 2025,
+      "all_counties": {
+        "coefficient": -0.0335,
+        "p_value": 0.8823,
+        "sample_size": 22,
+        "status": "calculated"
+      },
+      "multi_station_counties": {
+        "coefficient": -0.0462,
+        "p_value": 0.8754,
+        "sample_size": 14,
+        "status": "calculated"
+      },
+      "single_station_count": 8
+    }
+  ],
+  "limitations": [
+    "季節平均使用通過月涵蓋率門檻的一般站，先算縣市月平均，再等權平均季內月份。",
+    "矩陣採各年度縣市中位數，僅為相對位置，不是公平評分或政策門檻。",
+    "落後一期分析未控制氣象、排放、物價與政策時滯，不可推論支出效果。",
+    "排除單站縣市的敏感度分析會減少樣本，結果仍可能不穩定。"
+  ]
+}

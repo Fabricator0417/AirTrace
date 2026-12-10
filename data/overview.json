@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "year": 2025,
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "station_count": 77,
+  "eligible_station_count": 77,
+  "eligible_general_station_count": 59,
+  "county_count": 22,
+  "hourly_observation_count": 4050816,
+  "valid_observation_count": 3980206,
+  "notes": [
+    "75% 為專案門檻，不是官方標準",
+    "縣市值為符合門檻之一般站年均值等權平均"
+  ]
+}
